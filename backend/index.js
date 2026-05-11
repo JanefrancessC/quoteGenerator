@@ -16,6 +16,10 @@ const quotes = [
     quote: "I should have been more kind.",
     author: "Clive James",
   },
+  {
+    quote: "Whatever the mind of man can conceive and believe, it can achieve.",
+    author: "Napoleon Hill",
+  },
 ];
 
 function randomQuote() {
