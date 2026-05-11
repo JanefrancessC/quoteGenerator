@@ -1,6 +1,10 @@
 {
+  "name": "quote-server-backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "type": "module",
-
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1"
