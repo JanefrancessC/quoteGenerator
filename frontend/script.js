@@ -2,7 +2,8 @@ let containerEl = document.getElementById("container");
 let quoteBtn = document.getElementById("new-quote");
 
 async function displayQuotes() {
-  const url = "http://127.0.0.1:3000";
+  const url =
+    "https://janefrancessc-quote-server-backend.hosting.codeyourfuture.io/";
 
   try {
     const response = await fetch(url);
