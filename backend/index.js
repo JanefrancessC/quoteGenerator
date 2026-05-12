@@ -29,7 +29,11 @@ function randomQuote() {
 
 app.get("/", (req, res) => {
   const quote = randomQuote();
-  res.send(`"${quote.quote}" - ${quote.author}`);
+  res.json({
+    quote: quote.quote,
+    author: quote.author,
+  });
+  //   res.send(`"${quote.quote}" - ${quote.author}`);
 });
 
 app.post("/", (req, res) => {
