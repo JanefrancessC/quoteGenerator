@@ -40,7 +40,6 @@ const handleSubmit = async (e) => {
     authorEl.value = "";
 
     displayQuotes();
-    
   } catch (error) {
     console.error(error.message);
     feedbackEl.innerText = `Something went wrong.`;
