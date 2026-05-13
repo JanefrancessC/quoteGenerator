@@ -28,7 +28,10 @@ const handleSubmit = async (e) => {
       body: JSON.stringify({ quote, author }),
     });
 
-    if (!response.ok) throw new Error(`Status: ${response.status}`);
+    if (!response.ok) {
+      feedbackEl.innerText = await response.text();
+      return;
+    }
 
     feedbackEl.innerText = `Quote added successfully!`;
 

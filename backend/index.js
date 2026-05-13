@@ -60,6 +60,10 @@ app.post("/", (req, res) => {
         );
       return;
     }
+    if (!body.quote || !body.author) {
+        res.status(400).send(`Field cannot be empty!`)
+        return;
+    }
     quotes.push({
       quote: body.quote,
       author: body.author,
